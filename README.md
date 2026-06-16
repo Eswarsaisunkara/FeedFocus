@@ -63,4 +63,4 @@ VITE_API_BASE_URL=http://localhost:8080
 
 - Frontend: Vercel (or any static host)
 - API: Vercel (`feed-focus-backend-node/vercel.json` included)
-# FeedFocus
+
